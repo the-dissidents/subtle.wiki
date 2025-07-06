@@ -27,6 +27,9 @@ handler.showModal = async () => {
 </script>
 
 <DialogBase handler={inner}>
+  {#snippet header()}
+    <h3><!-- dialog title --></h3>
+  {/snippet}
   <!-- content here -->
 </DialogBase>
 ```
