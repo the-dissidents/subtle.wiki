@@ -16,7 +16,7 @@ let {
   handler = $bindable(),
 }: Props = $props();
 
-let inner: DialogHandler<void> = {};
+let inner = new DialogHandler<void>();
 handler.showModal = async () => {
   Debug.assert(inner !== undefined);
   /* insert preparation here */
