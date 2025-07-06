@@ -4,7 +4,7 @@
 <script lang="ts">
 import DialogBase from '../DialogBase.svelte';
 import { Debug } from '../Debug';
-import type { DialogHandler } from '../frontend/Dialogs';
+import { DialogHandler } from '../frontend/Dialogs';
 
 import { _ } from 'svelte-i18n';
 
