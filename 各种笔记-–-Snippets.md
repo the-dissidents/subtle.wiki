@@ -3,33 +3,34 @@
 ```svelte
 <script lang="ts">
 import DialogBase from '../DialogBase.svelte';
-import { Debug } from '../Debug';
-import { DialogHandler } from '../frontend/Dialogs';
+import { onMount } from 'svelte';
 
 import { _ } from 'svelte-i18n';
 
 interface Props {
-  handler: DialogHandler<void, /* return type here */>;
+  args: [/*...*/],
+  close: (ret: void /*...*/) => void
 }
-    
+
 let {
-  handler = $bindable(),
+  args: _args, close
 }: Props = $props();
 
-let inner = new DialogHandler<void>();
-handler.showModal = async () => {
-  Debug.assert(inner !== undefined);
+let inner: DialogBase;
+
+onMount(async () => {
   /* insert preparation here */
-  let btn = await inner.showModal!();
+  await inner.showModal!();
   /* insert processing here */
-  return /* result */;
-}
+  close(/*...*/);
+});
 </script>
 
-<DialogBase handler={inner}>
+<DialogBase bind:this={inner}>
   {#snippet header()}
     <h3><!-- dialog title --></h3>
   {/snippet}
+  
   <!-- content here -->
 </DialogBase>
 ```
