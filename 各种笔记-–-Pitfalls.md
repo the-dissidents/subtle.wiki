@@ -1,3 +1,9 @@
+## About buttons in `<form>`s
+
+`<button>`s in `<form>`s have a default `type="submit"`, meaning a click will submit the form. When the `action` attribute of the `<form>` is missing, the webview sends the request back to the current page's URL and causes a reload of the same page.
+
+To avoid the unintentional effect, either **avoid `<form>`s (but consider a11y!), add `preventDefault` to the submit event on the `<form>`, or explicitly set `type="button"` on buttons inside them**.
+
 ## Terribly Unintuitive Aspects of Svelte 5's Proxy-Based Reactivity
 
 The `state_proxy_equality_mismatch` message reads: "Reactive `$state(...)` proxies and the values they proxy have different identities ..." But what does that mean? It means you just **can't** compare the reference equality between them. And note that objects and arrays are deeply reactive; consider:
