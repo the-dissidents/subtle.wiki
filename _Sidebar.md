@@ -15,7 +15,7 @@
 ### 各种笔记
 
 - [Snippets](https://github.com/the-dissidents/subtle/wiki/%E5%90%84%E7%A7%8D%E7%AC%94%E8%AE%B0-%E2%80%93-Snippets)
-- [Svelte pitfalls](https://github.com/the-dissidents/subtle/wiki/%E5%90%84%E7%A7%8D%E7%AC%94%E8%AE%B0-%E2%80%93-Svelte-pitfalls)
+- [Pitfalls](https://github.com/the-dissidents/subtle/wiki/%E5%90%84%E7%A7%8D%E7%AC%94%E8%AE%B0-%E2%80%93-Pitfalls)
 - [The `wheel` Event Across Browsers and OS's](https://github.com/the-dissidents/subtle/wiki/%E5%90%84%E7%A7%8D%E7%AC%94%E8%AE%B0-%E2%80%93-The-%60wheel%60-Event-Across-Browsers-and-OS's)
 - [Input events across browsers](https://github.com/the-dissidents/subtle/wiki/%E5%90%84%E7%A7%8D%E7%AC%94%E8%AE%B0-%E2%80%93-Input-events-across-browsers)
 - [Mutable `Option<T>`](https://github.com/the-dissidents/subtle/wiki/%E5%90%84%E7%A7%8D%E7%AC%94%E8%AE%B0-%E2%80%93-mutable-Option)
